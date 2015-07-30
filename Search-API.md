@@ -391,295 +391,222 @@ This is the layout associated with the **masterfile** index.
 
 ```
 {
-    "name": "hms master file",
-    "commonKey": [
-        "hms_piid"
-    ],
-    "children": [
-        {
-            "name": "practitioner",
-            "physicalName": "V_PRACTITIONER",
-            "alias": "pract",
-            "key": [
-                "hms_piid"
-            ],
-            "physicalColumns": [
-                "hms_piid",
-                "name_prefix",
-                "first_name",
-                "middle_name1",
-                "middle_name2",
-                "last_name",
-                "name_suffix",
-                "credential1",
-                "credential2",
-                "gender_description",
-                "practitioner_type_description",
-                "date_born",
-                "date_died",
-                "update_date"
-            ],
-            "children": [
-                {
-                    "name": "address",
-                    "physicalName": "v_practitioner_address",
-                    "key": [
-                        "hms_piid",
-                        "address_key"
-                    ],
-                    "physicalColumns": [
-                        "hms_piid",
-                        "address_key",
-                        "address_type",
-                        "rank",
-                        "address_line1",
-                        "address_line2",
-                        "city_name",
-                        "state_code",
-                        "address_zip5",
-                        "address_zip4",
-                        "latitude",
-                        "longitude",
-                        "fips5_code",
-                        "cbsa_code",
-                        "census_block_group",
-                        "address_std_code",
-                        "lat_lon_resolution_code",
-                        "lid",
-                        "agid"
-                    ],
-                    "children": [
-                        {
-                            "name": "location",
-                            "physicalName": "location",
-                            "foreignKeys": [
-                                "address_key"
-                            ],
-                            "joinLayout": "m_address_index_loc"
-                        },
-                        {
-                            "name": "address_contact",
-                            "physicalName": "v_practitioner_addr_contact",
-                            "key": [
-                                "hms_piid",
-                                "address_key",
-                                "value",
-                                "type"
-                            ],
-                            "physicalColumns": [
-                                "hms_piid",
-                                "address_key",
-                                "value",
-                                "type"
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "specialty",
-                    "physicalName": "v_specialty",
-                    "key": [
-                        "hms_piid",
-                        "specialty_code",
-                        "type",
-                        "rank"
-                    ],
-                    "physicalColumns": [
-                        "hms_piid",
-                        "specialty_description",
-                        "type",
-                        "rank"
-                    ]
-                },
-                {
-                    "name": "contact",
-                    "physicalName": "v_practitioner_contact",
-                    "key": [
-                        "hms_piid",
-                        "value",
-                        "type"
-                    ],
-                    "physicalColumns": [
-                        "hms_piid",
-                        "value",
-                        "type"
-                    ]
-                },
-                {
-                    "name": "school",
-                    "physicalName": "m_school",
-                    "key": [
-                        "hms_piid",
-                        "school_code"
-                    ],
-                    "physicalColumns": [
-                        "hms_piid",
-                        "school_code",
-                        "school_name",
-                        "year_graduated",
-                        "rank"
-                    ]
-                },
-                {
-                    "name": "certification",
-                    "physicalName": "m_certification",
-                    "key": [
-                        "hms_piid",
-                        "certification_code"
-                    ],
-                    "physicalColumns": [
-                        "hms_piid",
-                        "certification_description",
-                        "board_description",
-                        "expiration_year",
-                        "issue_year",
-                        "renewal_year",
-                        "lifetime_flag",
-                        "rank"
-                    ]
-                },
-                {
-                    "name": "dea",
-                    "physicalName": "m_dea",
-                    "key": [
-                        "hms_piid",
-                        "dea_id"
-                    ],
-                    "physicalColumns": [
-                        "hms_piid",
-                        "dea_id",
-                        "expiration_date",
-                        "business_activity_code",
-                        "business_activity_sub_code",
-                        "dea_schedule",
-                        "active_flag",
-                        "rank"
-                    ]
-                },
-                {
-                    "name": "npi",
-                    "physicalName": "m_npi",
-                    "key": [
-                        "hms_piid",
-                        "npi"
-                    ],
-                    "physicalColumns": [
-                        "hms_piid",
-                        "npi",
-                        "rank",
-                        "entity_type_code",
-                        "replacement_npi",
-                        "last_update_date",
-                        "npi_status",
-                        "deactivation_reason_code",
-                        "deactivation_date",
-                        "reactivation_date"
-                    ],
-                    "children": [
-                        {
-                            "name": "npi_taxonomy",
-                            "physicalName": "m_npi_taxonomy",
-                            "key": [
-                                "hms_piid",
-                                "npi",
-                                "ansi_x12_taxonomy_code"
-                            ],
-                            "physicalColumns": [
-                                "hms_piid",
-                                "npi",
-                                "ansi_x12_taxonomy_code",
-                                "rank"
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "upin",
-                    "physicalName": "m_upin",
-                    "key": [
-                        "hms_piid",
-                        "upin_id"
-                    ],
-                    "physicalColumns": [
-                        "hms_piid",
-                        "upin_id",
-                        "rank"
-                    ]
-                },
-                {
-                    "name": "state_license",
-                    "physicalName": "m_state_license",
-                    "key": [
-                        "hms_piid",
-                        "state_code",
-                        "state_license_id",
-                        "state_license_type"
-                    ],
-                    "physicalColumns": [
-                        "hms_piid",
-                        "state_code",
-                        "state_license_id",
-                        "state_license_type",
-                        "state_license_status",
-                        "state_license_qualifier",
-                        "state_license_sub_qualifier",
-                        "expiration_date",
-                        "issue_date"
-                    ]
-                },
-                {
-                    "name": "state_csr",
-                    "physicalName": "m_state_csr",
-                    "key": [
-                        "hms_piid",
-                        "state_code",
-                        "csr_number"
-                    ],
-                    "physicalColumns": [
-                        "hms_piid",
-                        "csr_number",
-                        "state_code",
-                        "drug_schedule_auth_lvl_2",
-                        "drug_schedule_auth_lvl_2n",
-                        "drug_schedule_auth_lvl_3",
-                        "drug_schedule_auth_lvl_3n",
-                        "drug_schedule_auth_lvl_4",
-                        "drug_schedule_auth_lvl_5",
-                        "expiration_date",
-                        "issue_date"
-                    ]
-                },
-                {
-                    "name": "is_active",
-                    "physicalName": "m_vend_isactive",
-                    "key": [
-                        "hms_piid"
-                    ],
-                    "physicalColumns": [
-                        "hms_piid",
-                        "vend_flag_value"
-                    ],
-                    "virtualColumns": {
-                        "vend_flag_value": "value"
-                    }
-                },
-                {
-                    "name": "piid_migration",
-                    "physicalName": "M_PIID_MIGRATION",
-                    "key": [
-                        "hms_piid",
-                        "row_num"
-                    ],
-                    "physicalColumns": [
-                        "hms_piid",
-                        "new_piid",
-                        "piid_migration_status",
-                        "hops",
-                        "date_modified"
-                    ]
-                }
-            ]
-        }
-    ]
+    "name": "masterfile golden record",
+    "commonKey": [
+        "hms_piid"
+    ],
+    "children": [
+        {
+            "name": "practitioner",
+            "key": [
+                "hms_piid"
+            ],
+            "containers": {
+                "practitioner": {
+                    "columns": [
+                        "hms_piid",
+                        "name_prefix",
+                        "first_name",
+                        "middle_name1",
+                        "middle_name2",
+                        "last_name",
+                        "name_suffix",
+                        "credential1",
+                        "credential2",
+                        "gender_description",
+                        "practitioner_type_description",
+                        "date_born",
+                        "date_died"
+                    ],
+                },
+                "address": {
+                    "columns": [
+                        "address_key",
+                        "address_type",
+                        "rank",
+                        "address_line1",
+                        "address_line2",
+                        "city_name",
+                        "state_code",
+                        "address_zip5",
+                        "address_zip4",
+                        "latitude",
+                        "longitude",
+                        "fips5_code",
+                        "cbsa_code",
+                        "census_block_group",
+                        "address_std_code",
+                        "lat_lon_resolution_code",
+                        "lid",
+                        "agid"
+                    ],
+                },
+                "location": {
+                    "columns": [
+                        "latitude",
+                        "longitude"
+                    ],
+                    "id": [
+                        "address_key"
+                    ],
+                    "tags": {
+                        "latitude": "lat",
+                        "longitude": "lon"
+                    },
+                },
+                "address_contact": {
+                    "columns": [
+                        "address_key",
+                        "value",
+                        "type",
+                        "rank"
+                    ],
+                },
+                "specialty": {
+                    "columns": [
+                        "specialty_description",
+                        "type",
+                        "rank"
+                    ],
+                },
+                "contact": {
+                    "columns": [
+                        "value",
+                        "type"
+                    ],
+                },
+                "school": {
+                    "columns": [
+                        "school_code",
+                        "school_name",
+                        "year_graduated",
+                        "rank"
+                    ],
+                },
+                "certification": {
+                    "columns": [
+                        "certification_description",
+                        "board_description",
+                        "expiration_year",
+                        "issue_year",
+                        "renewal_year",
+                        "lifetime_flag",
+                        "rank"
+                    ],
+                },
+                "dea": {
+                    "columns": [
+                        "dea_id",
+                        "expiration_date",
+                        "business_activity_code",
+                        "business_activity_sub_code",
+                        "bac_description",
+                        "bac_subbac_description",
+                        "dea_schedule",
+                        "active_flag",
+                        "x_dea",
+                        "address_line1",
+                        "address_line2",
+                        "city_name",
+                        "state_code",
+                        "address_zip5",
+                        "address_zip4",
+                        "rank"
+                    ],
+                },
+                "npi": {
+                    "columns": [
+                        "npi",
+                        "rank",
+                        "entity_type_code",
+                        "replacement_npi",
+                        "npi_status",
+                        "deactivation_reason_code",
+                        "deactivation_date",
+                        "reactivation_date"
+                    ],
+                },
+                "npi_taxonomy": {
+                    "columns": [
+                        "npi",
+                        "ansi_x12_taxonomy_code",
+                        "rank"
+                    ],
+                },
+                "upin": {
+                    "columns": [
+                        "upin_id",
+                        "rank"
+                    ],
+                },
+                "sanctions": {
+                    "columns": [
+                        "sanction_id"
+                    ],
+                },
+                "sanction_actions": {
+                    "columns": [
+                        "sanction_id",
+                        "hms_action_code",
+                        "hms_board_code",
+                        "action_date",
+                        "sanction_period_start_date",
+                        "sanction_period_end_date",
+                        "month_duration",
+                        "fine_amount"
+                    ],
+                },
+                "sanction_offenses": {
+                    "columns": [
+                        "sanction_id",
+                        "hms_offense_code",
+                        "hms_offense_date"
+                    ],
+                },
+                "state_license": {
+                    "columns": [
+                        "state_code",
+                        "state_license_id",
+                        "state_license_type",
+                        "state_license_status",
+                        "state_license_qualifier",
+                        "state_license_sub_qualifier",
+                        "expiration_date",
+                        "issue_date"
+                    ],
+                },
+                "state_csr": {
+                    "columns": [
+                        "csr_number",
+                        "state_code",
+                        "drug_schedule_auth_lvl_2",
+                        "drug_schedule_auth_lvl_2n",
+                        "drug_schedule_auth_lvl_3",
+                        "drug_schedule_auth_lvl_3n",
+                        "drug_schedule_auth_lvl_4",
+                        "drug_schedule_auth_lvl_5",
+                        "expiration_date",
+                        "issue_date"
+                    ],
+                },
+                "is_active": {
+                    "columns": [
+                        "vend_flag_value"
+                    ],
+                    "tags": {
+                        "vend_flag_value": "value"
+                    },
+                },
+                "piid_migration": {
+                    "columns": [
+                        "new_piid",
+                        "piid_migration_status",
+                        "hops",
+                        "date_modified"
+                    ]
+                }
+            }
+        }
+    ]
 }
 ```
