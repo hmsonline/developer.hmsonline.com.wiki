@@ -391,11 +391,11 @@ This is the layout associated with the **masterfile** index.
 
 ```
 {
-    "name": "masterfile golden record",
-    "commonKey": [
-        "hms_piid"
-    ],
-    "children": [
+    "name": "masterfile golden record",
+    "commonKey": [
+        "hms_piid"
+    ],
+    "children": [
         {
             "name": "practitioner",
             "key": [
