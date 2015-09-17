@@ -548,7 +548,9 @@ This is the layout associated with the **masterfile** index.
                     "columns": [
                         "sanction_id",
                         "hms_action_code",
+                        "hms_action_desc",
                         "hms_board_code",
+                        "hms_board_desc",
                         "action_date",
                         "sanction_period_start_date",
                         "sanction_period_end_date",
@@ -560,6 +562,7 @@ This is the layout associated with the **masterfile** index.
                     "columns": [
                         "sanction_id",
                         "hms_offense_code",
+                        "hms_offense_desc",
                         "hms_offense_date"
                     ],
                 },
