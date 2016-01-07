@@ -469,7 +469,7 @@ This is the layout associated with the **masterfile** index.
                         "rank"
                     ],
                 },
-                "derived_specialty: {
+                "derived_specialty": {
                     "columns": [
                         "specialty_description",
                         "rank"
