@@ -468,6 +468,12 @@ This is the layout associated with the **masterfile** index.
                         "type",
                         "rank"
                     ],
+                },
+                "derived_specialty: {
+                    "columns": [
+                        "specialty_description",
+                        "rank"
+                    ],
                 },
                 "contact": {
                     "columns": [
