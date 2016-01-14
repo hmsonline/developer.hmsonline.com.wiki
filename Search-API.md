@@ -468,12 +468,6 @@ This is the layout associated with the **masterfile** index.
                         "type",
                         "rank"
                     ],
-                },
-                "derived_specialty": {
-                    "columns": [
-                        "specialty_description",
-                        "rank"
-                    ],
                 },
                 "contact": {
                     "columns": [
@@ -506,19 +500,25 @@ This is the layout associated with the **masterfile** index.
                         "expiration_date",
                         "business_activity_code",
                         "business_activity_sub_code",
-                        "bac_description",
-                        "bac_subbac_description",
                         "dea_schedule",
                         "active_flag",
-                        "x_dea",
+                        "rank",
                         "address_line1",
                         "address_line2",
                         "city_name",
                         "state_code",
                         "address_zip5",
                         "address_zip4",
-                        "rank"
+                        "x_dea",
+                        "bac_description",
+                        "bac_subbac_description"
                     ],
+                },
+                "derived_specialty": {
+                    "columns": [
+                        "rank",
+                        "specialty_description"
+                    ],
                 },
                 "npi": {
                     "columns": [
@@ -543,33 +543,6 @@ This is the layout associated with the **masterfile** index.
                     "columns": [
                         "upin_id",
                         "rank"
-                    ],
-                },
-                "sanctions": {
-                    "columns": [
-                        "sanction_id"
-                    ],
-                },
-                "sanction_actions": {
-                    "columns": [
-                        "sanction_id",
-                        "hms_action_code",
-                        "hms_action_desc",
-                        "hms_board_code",
-                        "hms_board_desc",
-                        "action_date",
-                        "sanction_period_start_date",
-                        "sanction_period_end_date",
-                        "month_duration",
-                        "fine_amount"
-                    ],
-                },
-                "sanction_offenses": {
-                    "columns": [
-                        "sanction_id",
-                        "hms_offense_code",
-                        "hms_offense_desc",
-                        "hms_offense_date"
                     ],
                 },
                 "state_license": {
@@ -597,6 +570,33 @@ This is the layout associated with the **masterfile** index.
                         "expiration_date",
                         "issue_date"
                     ],
+                },
+                "sanctions": {
+                    "columns": [
+                        "sanction_id"
+                    ],
+                },
+                "sanction_offenses": {
+                    "columns": [
+                        "sanction_id",
+                        "hms_offense_code",
+                        "hms_offense_desc",
+                        "hms_offense_date"
+                    ],
+                },
+                "sanction_actions": {
+                    "columns": [
+                        "sanction_id",
+                        "fine_amount",
+                        "sanction_period_start_date",
+                        "hms_board_code",
+                        "hms_board_desc",
+                        "action_date",
+                        "hms_action_code",
+                        "hms_action_desc",
+                        "sanction_period_end_date",
+                        "month_duration"
+                    ],
                 },
                 "is_active": {
                     "columns": [
