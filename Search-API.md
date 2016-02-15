@@ -391,231 +391,231 @@ This is the layout associated with the **masterfile** index.
 
 ```
 {
-    "name": "masterfile golden record",
-    "commonKey": [
+  "name": "masterfile golden record",
+  "commonKey": [
+    "hms_piid"
+  ],
+  "children": [
+    {
+      "name": "practitioner",
+      "key": [
         "hms_piid"
-    ],
-    "children": [
-        {
-            "name": "practitioner",
-            "key": [
-                "hms_piid"
-            ],
-            "containers": {
-                "practitioner": {
-                    "columns": [
-                        "hms_piid",
-                        "name_prefix",
-                        "first_name",
-                        "middle_name1",
-                        "middle_name2",
-                        "last_name",
-                        "name_suffix",
-                        "credential1",
-                        "credential2",
-                        "gender_description",
-                        "practitioner_type_description",
-                        "date_born",
-                        "date_died"
-                    ]
-                },
-                "address": {
-                    "columns": [
-                        "address_key",
-                        "address_type",
-                        "rank",
-                        "address_line1",
-                        "address_line2",
-                        "city_name",
-                        "state_code",
-                        "address_zip5",
-                        "address_zip4",
-                        "latitude",
-                        "longitude",
-                        "fips5_code",
-                        "cbsa_code",
-                        "census_block_group",
-                        "address_std_code",
-                        "lat_lon_resolution_code",
-                        "lid",
-                        "agid"
-                    ]
-                },
-                "location": {
-                    "columns": [
-                        "latitude",
-                        "longitude"
-                    ],
-                    "id": [
-                        "address_key"
-                    ],
-                    "tags": {
-                        "latitude": "lat",
-                        "longitude": "lon"
-                    }
-                },
-                "address_contact": {
-                    "columns": [
-                        "address_key",
-                        "value",
-                        "type",
-                        "rank"
-                    ]
-                },
-                "specialty": {
-                    "columns": [
-                        "specialty_description",
-                        "type",
-                        "rank"
-                    ]
-                },
-                "contact": {
-                    "columns": [
-                        "value",
-                        "type"
-                    ]
-                },
-                "school": {
-                    "columns": [
-                        "school_code",
-                        "school_name",
-                        "year_graduated",
-                        "rank"
-                    ]
-                },
-                "certification": {
-                    "columns": [
-                        "certification_description",
-                        "board_description",
-                        "expiration_year",
-                        "issue_year",
-                        "renewal_year",
-                        "lifetime_flag",
-                        "rank"
-                    ]
-                },
-                "dea": {
-                    "columns": [
-                        "dea_id",
-                        "expiration_date",
-                        "business_activity_code",
-                        "business_activity_sub_code",
-                        "dea_schedule",
-                        "active_flag",
-                        "rank",
-                        "address_line1",
-                        "address_line2",
-                        "city_name",
-                        "state_code",
-                        "address_zip5",
-                        "address_zip4",
-                        "x_dea",
-                        "bac_description",
-                        "bac_subbac_description"
-                    ]
-                },
-                "derived_specialty": {
-                    "columns": [
-                        "rank",
-                        "specialty_description"
-                    ]
-                },
-                "npi": {
-                    "columns": [
-                        "npi",
-                        "rank",
-                        "entity_type_code",
-                        "replacement_npi",
-                        "npi_status",
-                        "deactivation_reason_code",
-                        "deactivation_date",
-                        "reactivation_date"
-                    ]
-                },
-                "npi_taxonomy": {
-                    "columns": [
-                        "npi",
-                        "ansi_x12_taxonomy_code",
-                        "rank"
-                    ]
-                },
-                "upin": {
-                    "columns": [
-                        "upin_id",
-                        "rank"
-                    ]
-                },
-                "state_license": {
-                    "columns": [
-                        "state_code",
-                        "state_license_id",
-                        "state_license_type",
-                        "state_license_status",
-                        "state_license_qualifier",
-                        "state_license_sub_qualifier",
-                        "expiration_date",
-                        "issue_date"
-                    ]
-                },
-                "state_csr": {
-                    "columns": [
-                        "csr_number",
-                        "state_code",
-                        "drug_schedule_auth_lvl_2",
-                        "drug_schedule_auth_lvl_2n",
-                        "drug_schedule_auth_lvl_3",
-                        "drug_schedule_auth_lvl_3n",
-                        "drug_schedule_auth_lvl_4",
-                        "drug_schedule_auth_lvl_5",
-                        "expiration_date",
-                        "issue_date"
-                    ]
-                },
-                "sanctions": {
-                    "columns": [
-                        "sanction_id"
-                    ]
-                },
-                "sanction_offenses": {
-                    "columns": [
-                        "sanction_id",
-                        "hms_offense_code",
-                        "hms_offense_desc",
-                        "hms_offense_date"
-                    ]
-                },
-                "sanction_actions": {
-                    "columns": [
-                        "sanction_id",
-                        "fine_amount",
-                        "sanction_period_start_date",
-                        "hms_board_code",
-                        "hms_board_desc",
-                        "action_date",
-                        "hms_action_code",
-                        "hms_action_desc",
-                        "sanction_period_end_date",
-                        "month_duration"
-                    ]
-                },
-                "is_active": {
-                    "columns": [
-                        "vend_flag_value"
-                    ],
-                    "tags": {
-                        "vend_flag_value": "value"
-                    }
-                },
-                "piid_migration": {
-                    "columns": [
-                        "new_piid",
-                        "piid_migration_status",
-                        "hops",
-                        "date_modified"
-                    ]
-                }
-            }
-        }
-    ]
+      ],
+      "containers": {
+        "practitioner": {
+          "columns": [
+            "hms_piid",
+            "name_prefix",
+            "first_name",
+            "middle_name1",
+            "middle_name2",
+            "last_name",
+            "name_suffix",
+            "credential1",
+            "credential2",
+            "gender_description",
+            "practitioner_type_description",
+            "date_born",
+            "date_died"
+          ]
+        },
+        "address": {
+          "columns": [
+            "address_key",
+            "address_type",
+            "rank",
+            "address_line1",
+            "address_line2",
+            "city_name",
+            "state_code",
+            "address_zip5",
+            "address_zip4",
+            "latitude",
+            "longitude",
+            "fips5_code",
+            "cbsa_code",
+            "census_block_group",
+            "address_std_code",
+            "lat_lon_resolution_code",
+            "lid",
+            "agid"
+          ]
+        },
+        "location": {
+          "columns": [
+            "latitude",
+            "longitude"
+          ],
+          "id": [
+            "address_key"
+          ],
+          "tags": {
+            "latitude": "lat",
+            "longitude": "lon"
+          }
+        },
+        "address_contact": {
+          "columns": [
+            "address_key",
+            "value",
+            "type",
+            "rank"
+          ]
+        },
+        "specialty": {
+          "columns": [
+            "specialty_description",
+            "type",
+            "rank"
+          ]
+        },
+        "contact": {
+          "columns": [
+            "value",
+            "type"
+          ]
+        },
+        "school": {
+          "columns": [
+            "school_code",
+            "school_name",
+            "year_graduated",
+            "rank"
+          ]
+        },
+        "certification": {
+          "columns": [
+            "certification_description",
+            "board_description",
+            "expiration_year",
+            "issue_year",
+            "renewal_year",
+            "lifetime_flag",
+            "rank"
+          ]
+        },
+        "dea": {
+          "columns": [
+            "dea_id",
+            "expiration_date",
+            "business_activity_code",
+            "business_activity_sub_code",
+            "dea_schedule",
+            "active_flag",
+            "rank",
+            "address_line1",
+            "address_line2",
+            "city_name",
+            "state_code",
+            "address_zip5",
+            "address_zip4",
+            "x_dea",
+            "bac_description",
+            "bac_subbac_description"
+          ]
+        },
+        "derived_specialty": {
+          "columns": [
+            "rank",
+            "specialty_description"
+          ]
+        },
+        "npi": {
+          "columns": [
+            "npi",
+            "rank",
+            "entity_type_code",
+            "replacement_npi",
+            "npi_status",
+            "deactivation_reason_code",
+            "deactivation_date",
+            "reactivation_date"
+          ]
+        },
+        "npi_taxonomy": {
+          "columns": [
+            "npi",
+            "ansi_x12_taxonomy_code",
+            "rank"
+          ]
+        },
+        "upin": {
+          "columns": [
+            "upin_id",
+            "rank"
+          ]
+        },
+        "state_license": {
+          "columns": [
+            "state_code",
+            "state_license_id",
+            "state_license_type",
+            "state_license_status",
+            "state_license_qualifier",
+            "state_license_sub_qualifier",
+            "expiration_date",
+            "issue_date"
+          ]
+        },
+        "state_csr": {
+          "columns": [
+            "csr_number",
+            "state_code",
+            "drug_schedule_auth_lvl_2",
+            "drug_schedule_auth_lvl_2n",
+            "drug_schedule_auth_lvl_3",
+            "drug_schedule_auth_lvl_3n",
+            "drug_schedule_auth_lvl_4",
+            "drug_schedule_auth_lvl_5",
+            "expiration_date",
+            "issue_date"
+          ]
+        },
+        "sanctions": {
+          "columns": [
+            "sanction_id"
+          ]
+        },
+        "sanction_offenses": {
+          "columns": [
+            "sanction_id",
+            "hms_offense_code",
+            "hms_offense_desc",
+            "hms_offense_date"
+          ]
+        },
+        "sanction_actions": {
+          "columns": [
+            "sanction_id",
+            "fine_amount",
+            "sanction_period_start_date",
+            "hms_board_code",
+            "hms_board_desc",
+            "action_date",
+            "hms_action_code",
+            "hms_action_desc",
+            "sanction_period_end_date",
+            "month_duration"
+          ]
+        },
+        "is_active": {
+          "columns": [
+            "vend_flag_value"
+          ],
+          "tags": {
+            "vend_flag_value": "value"
+          }
+        },
+        "piid_migration": {
+          "columns": [
+            "new_piid",
+            "piid_migration_status",
+            "hops",
+            "date_modified"
+          ]
+        }
+      }
+    }
+  ]
 }
 ```
