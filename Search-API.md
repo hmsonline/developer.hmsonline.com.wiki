@@ -417,7 +417,7 @@ This is the layout associated with the **masterfile** index.
                         "practitioner_type_description",
                         "date_born",
                         "date_died"
-                    ],
+                    ]
                 },
                 "address": {
                     "columns": [
@@ -439,7 +439,7 @@ This is the layout associated with the **masterfile** index.
                         "lat_lon_resolution_code",
                         "lid",
                         "agid"
-                    ],
+                    ]
                 },
                 "location": {
                     "columns": [
@@ -452,7 +452,7 @@ This is the layout associated with the **masterfile** index.
                     "tags": {
                         "latitude": "lat",
                         "longitude": "lon"
-                    },
+                    }
                 },
                 "address_contact": {
                     "columns": [
@@ -460,20 +460,20 @@ This is the layout associated with the **masterfile** index.
                         "value",
                         "type",
                         "rank"
-                    ],
+                    ]
                 },
                 "specialty": {
                     "columns": [
                         "specialty_description",
                         "type",
                         "rank"
-                    ],
+                    ]
                 },
                 "contact": {
                     "columns": [
                         "value",
                         "type"
-                    ],
+                    ]
                 },
                 "school": {
                     "columns": [
@@ -481,7 +481,7 @@ This is the layout associated with the **masterfile** index.
                         "school_name",
                         "year_graduated",
                         "rank"
-                    ],
+                    ]
                 },
                 "certification": {
                     "columns": [
@@ -492,7 +492,7 @@ This is the layout associated with the **masterfile** index.
                         "renewal_year",
                         "lifetime_flag",
                         "rank"
-                    ],
+                    ]
                 },
                 "dea": {
                     "columns": [
@@ -512,13 +512,13 @@ This is the layout associated with the **masterfile** index.
                         "x_dea",
                         "bac_description",
                         "bac_subbac_description"
-                    ],
+                    ]
                 },
                 "derived_specialty": {
                     "columns": [
                         "rank",
                         "specialty_description"
-                    ],
+                    ]
                 },
                 "npi": {
                     "columns": [
@@ -530,20 +530,20 @@ This is the layout associated with the **masterfile** index.
                         "deactivation_reason_code",
                         "deactivation_date",
                         "reactivation_date"
-                    ],
+                    ]
                 },
                 "npi_taxonomy": {
                     "columns": [
                         "npi",
                         "ansi_x12_taxonomy_code",
                         "rank"
-                    ],
+                    ]
                 },
                 "upin": {
                     "columns": [
                         "upin_id",
                         "rank"
-                    ],
+                    ]
                 },
                 "state_license": {
                     "columns": [
@@ -555,7 +555,7 @@ This is the layout associated with the **masterfile** index.
                         "state_license_sub_qualifier",
                         "expiration_date",
                         "issue_date"
-                    ],
+                    ]
                 },
                 "state_csr": {
                     "columns": [
@@ -569,12 +569,12 @@ This is the layout associated with the **masterfile** index.
                         "drug_schedule_auth_lvl_5",
                         "expiration_date",
                         "issue_date"
-                    ],
+                    ]
                 },
                 "sanctions": {
                     "columns": [
                         "sanction_id"
-                    ],
+                    ]
                 },
                 "sanction_offenses": {
                     "columns": [
@@ -582,7 +582,7 @@ This is the layout associated with the **masterfile** index.
                         "hms_offense_code",
                         "hms_offense_desc",
                         "hms_offense_date"
-                    ],
+                    ]
                 },
                 "sanction_actions": {
                     "columns": [
@@ -596,7 +596,7 @@ This is the layout associated with the **masterfile** index.
                         "hms_action_desc",
                         "sanction_period_end_date",
                         "month_duration"
-                    ],
+                    ]
                 },
                 "is_active": {
                     "columns": [
@@ -604,7 +604,7 @@ This is the layout associated with the **masterfile** index.
                     ],
                     "tags": {
                         "vend_flag_value": "value"
-                    },
+                    }
                 },
                 "piid_migration": {
                     "columns": [
