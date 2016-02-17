@@ -8,10 +8,10 @@ To use the Starter Kit, you will need to have **[[Security Credentials|Security 
 
 The application calling the API should explicitly set the communication for SSL to use the following:
 
-ServicePointManager.SecurityProtocol |= SecurityProtocolType.Tls
-                                        | SecurityProtocolType.Tls11
-                                        | SecurityProtocolType.Tls12
-                                        | SecurityProtocolType.Ssl3
+     ServicePointManager.SecurityProtocol |= SecurityProtocolType.Tls
+                                             | SecurityProtocolType.Tls11
+                                             | SecurityProtocolType.Tls12
+                                             | SecurityProtocolType.Ssl3
 
 **Note:** The **.NET C# Starter Kit for HMS API** was built in .NET v4.5.
 
