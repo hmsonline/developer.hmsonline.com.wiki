@@ -1,5 +1,5 @@
 ```php
-  #!/usr/bin/php -q
+#!/usr/bin/php -q
   <?php
     function CallAPI($url, $data)
     {
@@ -9,7 +9,6 @@
       curl_setopt($curl, CURLOPT_POSTFIELDS, $data);
       curl_setopt($curl, CURLOPT_URL, $url);
       curl_setopt($curl, CURLOPT_RETURNTRANSFER, 1);
-      curl_setopt($curl, CURLOPT_VERBOSE, TRUE);
       curl_setopt($curl, CURLOPT_SSLVERSION, CURL_SSLVERSION_TLSv1_2);
       curl_setopt($curl, CURLOPT_HTTPHEADER, array(
                                             'Content-Type: application/json',
@@ -25,7 +24,7 @@
     $secret = '<CHANGE ME>';
     $timestamp = time() * 1000;
     $context_path = '/v1/search/masterfile?timestamp=' . $timestamp . '&key=' . $key;
-    $url = 'https://api.hmsonline.com/' . $context_path;
+    $url = 'https://api.hmsonline.com' . $context_path;
 
     // generate signature
     $secret_bytes = base64_decode($secret);
