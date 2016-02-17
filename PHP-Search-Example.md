@@ -1,8 +1,8 @@
 ```php
-    #!/usr/bin/php -q
-    <?php
-      function CallAPI($url, $data)
-      {
+  #!/usr/bin/php -q
+  <?php
+    function CallAPI($url, $data)
+    {
       $curl = curl_init();
 
       curl_setopt($curl, CURLOPT_POST,1);
