@@ -608,6 +608,20 @@ This is the layout associated with the **masterfile** index.
             "month_duration"
           ]
         },
+        "medicare_participation": {
+          "columns": [
+            "participation_flag",  
+          ]
+        },
+        "medicare_enrollment": {
+          "columns": [
+            "first_name",
+            "last_name",
+            "effective_date",
+            "end_date",
+            "opt_out_flag"
+          ]
+        },
         "is_active": {
           "columns": [
             "vend_flag_value"
