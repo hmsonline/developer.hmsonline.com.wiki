@@ -610,7 +610,7 @@ This is the layout associated with the **masterfile** index.
         },
         "medicare_participation": {
           "columns": [
-            "participation_flag",  
+            "participation_flag"  
           ]
         },
         "medicare_enrollment": {
