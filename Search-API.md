@@ -529,7 +529,8 @@ This is the layout associated with the **masterfile** index.
             "npi_status",
             "deactivation_reason_code",
             "deactivation_date",
-            "reactivation_date"
+            "reactivation_date",
+            "enumeration_date"
           ]
         },
         "npi_taxonomy": {
@@ -568,7 +569,16 @@ This is the layout associated with the **masterfile** index.
             "drug_schedule_auth_lvl_4",
             "drug_schedule_auth_lvl_5",
             "expiration_date",
-            "issue_date"
+            "issue_date", 
+            "status",
+            "sub_status",
+            "schedule",
+            "address_line1",
+            "address_line2",
+            "city_name", 
+            "address_state",
+            "address_zip5",
+            "address_zip4"
           ]
         },
         "sanctions": {
